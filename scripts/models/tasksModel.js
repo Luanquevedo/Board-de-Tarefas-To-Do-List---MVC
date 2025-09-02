@@ -1,4 +1,4 @@
-var Model = (function () { // use "var" pra ficar global
+var Model = (function () {
     var tasks = [
         { id: 1, label: 'frontend', description: 'Implementar tela', createdAt: new Date('2024-08-21'), status: false },
         { id: 2, label: 'backend', description: 'Criar endpoint', createdAt: new Date('2024-08-21'), status: false },
